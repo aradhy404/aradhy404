@@ -11,18 +11,7 @@
 
 ## 🚀 About Me
 
-I'm an Information Technology student who enjoys building things, solving problems, and understanding how software works behind the scenes.
-
-- 🎓 B.Tech in **Information Technology**
-- 🧠 Practicing **Data Structures & Algorithms**
-- ⚙️ Currently focused on **Backend Development**
-- 🌐 Learning **JavaScript, Node.js, Express & APIs**
-- 🗄️ Exploring **Databases and server-side development**
-- 🛠️ Building projects while learning instead of only following tutorials
-- 🎯 Long-term goal: become a strong **Software Engineer / SDE**
-- 📈 Always trying to improve my problem-solving and development skills
-
-> **Learn → Build → Break → Debug → Improve → Repeat.**
+IT undergraduate focused on backend development with Node.js, Express and PostgreSQL. I built and deployed Klip, a ledger for tracking money and favours. Looking for a backend internship.
 
 ---
 
