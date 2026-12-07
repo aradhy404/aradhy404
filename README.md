@@ -6,14 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Backend+Development+%7C+DSA+%7C+Problem+Solving;Building+Projects+%7C+Learning+Every+Day;Aspiring+Software+Engineer" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/aradhy404">
-    <img src="https://komarev.com/ghpvc/?username=aradhy404&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/aradhy404?tab=followers">
-    <img src="https://img.shields.io/github/followers/aradhy404?label=Followers&style=flat" alt="GitHub Followers" />
-  </a>
-</p>
 
 ---
 
@@ -55,7 +47,7 @@ I'm an Information Technology student who enjoys building things, solving proble
 
 ### Backend & Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb" alt="Backend and Databases" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres" alt="Backend and Databases" />
 </p>
 
 ### Tools & Platforms
@@ -66,24 +58,6 @@ I'm an Information Technology student who enjoys building things, solving proble
 ---
 
 
-### 🔹 More Projects Coming...
-
-I'm continuously building projects as I learn new technologies.
-
----
-
-## 🧩 Problem Solving
-
-I regularly practice programming problems to improve my:
-
-- Data Structures
-- Algorithms
-- Logical thinking
-- Time & space complexity
-- Problem-solving skills
-
-
----
 
 ## 🌐 Connect With Me
 
