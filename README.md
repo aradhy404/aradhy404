@@ -43,6 +43,9 @@ I'm an Information Technology student who enjoys building things, solving proble
 - Entry lifecycle (confirm, dispute, settle) with per-user permissions
 - SQL migrations, rate-limited auth routes, deployed on Render and Neon
 
+---
+  
+
 ## 🧰 Tech Stack
 
 ### Languages
@@ -62,43 +65,6 @@ I'm an Information Technology student who enjoys building things, solving proble
 
 ---
 
-## 📚 Currently Learning
-
-```text
-Data Structures & Algorithms
-        ↓
-JavaScript
-        ↓
-Node.js + Express
-        ↓
-REST APIs
-        ↓
-Databases
-        ↓
-Backend Projects
-        ↓
-Better Software Engineering
-```
-
----
-
-## 💻 Featured Projects
-
-### 🔹 DSA Visualizer
-An interactive web project for visualizing sorting algorithms and understanding how they work.
-
-**Highlights:**
-- Array generation and visualization
-- Bubble Sort
-- Selection Sort
-- Sorting speed control
-- Pause / Resume functionality
-- Algorithm complexity information
-- Interactive UI
-
-🔗 **Live:** https://aradhy404.github.io/DSA-visualizer/
-
----
 
 ### 🔹 More Projects Coming...
 
@@ -116,76 +82,6 @@ I regularly practice programming problems to improve my:
 - Time & space complexity
 - Problem-solving skills
 
-### 🧠 DSA Roadmap
-
-```text
-Arrays
-  ↓
-Strings
-  ↓
-Linked Lists
-  ↓
-Stacks & Queues
-  ↓
-Binary Search
-  ↓
-Trees
-  ↓
-Graphs
-  ↓
-Dynamic Programming
-```
-
----
-
-
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
-
----
-
-## 🎯 2026 Goals
-
-- [ ] Strengthen DSA fundamentals
-- [ ] Solve more LeetCode problems
-- [ ] Become comfortable with JavaScript
-- [ ] Build strong backend projects
-- [ ] Learn databases properly
-- [ ] Build and deploy production-style APIs
-- [ ] Improve Git & GitHub workflow
-- [ ] Build a solid software engineering portfolio
-- [ ] Prepare for internships
-
----
-
-## 📈 My Development Journey
-
-```text
-     DSA
-      │
-      ├──────────────┐
-      ↓              ↓
- Problem Solving   C++
-      │
-      ↓
- Backend Development
-      │
-      ├── JavaScript
-      ├── Node.js
-      ├── Express
-      ├── REST APIs
-      └── Databases
-              │
-              ↓
-         Real Projects
-              │
-              ↓
-       Software Engineer
-```
 
 ---
 
