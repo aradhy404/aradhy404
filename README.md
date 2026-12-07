@@ -34,6 +34,15 @@ I'm an Information Technology student who enjoys building things, solving proble
 
 ---
 
+## Featured Projects
+
+### Klip: a private ledger for money and favours
+[Live app](https://klip-client.vercel.app) · [API code](https://github.com/aradhy404/KLIP-SERVER)
+
+- REST API in Express 5 and PostgreSQL with JWT auth and bcrypt
+- Entry lifecycle (confirm, dispute, settle) with per-user permissions
+- SQL migrations, rate-limited auth routes, deployed on Render and Neon
+
 ## 🧰 Tech Stack
 
 ### Languages
